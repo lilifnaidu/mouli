@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #123B2A;
+  --color-forest-deep: #0B261B;
+  --color-forest-light: #1C523B;
+  --color-botanical: #3F7955;
+  --color-sage: #A9BCA5;
+  --color-sage-soft: #DCE6D9;
+  --color-cream: #F5F3EA;
+  --color-cream-dark: #EAE6D6;
+  --color-earth: #8B7158;
+  --color-earth-light: #B0977E;
+  --color-ink: #16231D;
+  --color-muted: #516159;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: rgba(63, 121, 85, 0.22);
+    color: #123B2A;
+  }
+}
+
+.glass-light {
+  background: rgba(245, 243, 234, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-dark {
+  background: rgba(18, 59, 42, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.architectural-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(18, 59, 42, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(18, 59, 42, 0.045) 1px,
+      transparent 1px
+    );
+  background-size: 48px 48px;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F3EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A9BCA5;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F7955;
+}
